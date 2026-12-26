@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Training programs and schedule - البرامج والجدول">
+  <title data-ar="البرامج | نادي الأفق الرياضي" data-en="Programs | Horizon Sports Club">البرامج | نادي الأفق الرياضي</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    #programsTable tbody td:first-child {
+      font-weight: 800;
+      color: var(--navy);
+    }
+    #programsTable tbody tr[hidden] {
+      display: none;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.05rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--lime);
+      color: var(--navy);
+    }
+  </style>
+</head>
+<body>
+
+  <header id="site-header">
+    <nav id="navbar" class="container" aria-label="Main navigation">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span data-ar="نادي الأفق" data-en="Horizon Club">نادي الأفق</span>
+      </a>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+        <li><a href="about.html" data-ar="من نحن" data-en="About">من نحن</a></li>
+        <li><a href="programs.html" class="active" data-ar="البرامج" data-en="Programs">البرامج</a></li>
+        <li><a href="gallery.html" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+        <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+        <li><a href="team.html" data-ar="فريق العمل" data-en="Team">فريق العمل</a></li>
+      </ul>
+      <button id="langBtn" class="btn btn-small" type="button">English</button>
+      <button id="menuBtn" class="icon-btn" type="button" aria-expanded="false"
+              aria-label="القائمة" data-ar-aria-label="القائمة" data-en-aria-label="Menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-ar="البرامج والجدول" data-en="Programs and schedule">البرامج والجدول</h1>
+        <p data-ar="تعرّف على الرياضات المتاحة وأوقات التدريب والرسوم الشهرية."
+           data-en="Discover the available sports, training times and monthly fees.">تعرّف على الرياضات المتاحة وأوقات التدريب والرسوم الشهرية.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters">
+          <button class="filter-btn active" type="button" data-filter="all" data-ar="الكل" data-en="All">الكل</button>
+          <button class="filter-btn" type="button" data-filter="team" data-ar="رياضات جماعية" data-en="Team sports">رياضات جماعية</button>
+          <button class="filter-btn" type="button" data-filter="solo" data-ar="رياضات فردية" data-en="Individual sports">رياضات فردية</button>
+        </div>
+
+        <div class="table-wrap">
+          <table id="programsTable">
+            <caption data-ar="جدول البرامج التدريبية" data-en="Training programs table">جدول البرامج التدريبية</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-ar="الرياضة" data-en="Sport">الرياضة</th>
+                <th scope="col" data-ar="الفئة العمرية" data-en="Age group">الفئة العمرية</th>
+                <th scope="col" data-ar="الأيام" data-en="Days">الأيام</th>
+                <th scope="col" data-ar="الوقت" data-en="Time">الوقت</th>
+                <th scope="col" data-ar="الرسوم الشهرية" data-en="Monthly fee">الرسوم الشهرية</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-type="team">
+                <td data-ar="كرة القدم" data-en="Football">كرة القدم</td>
+                <td data-ar="8 – 16 سنة" data-en="8 – 16 years">8 – 16 سنة</td>
+                <td data-ar="الأحد، الثلاثاء، الخميس" data-en="Sun, Tue, Thu">الأحد، الثلاثاء، الخميس</td>
+                <td data-ar="5:00 م" data-en="5:00 PM">5:00 م</td>
+                <td data-ar="250 ريال" data-en="SAR 250">250 ريال</td>
+              </tr>
+              <tr data-type="team">
+                <td data-ar="كرة السلة" data-en="Basketball">كرة السلة</td>
+                <td data-ar="10 – 18 سنة" data-en="10 – 18 years">10 – 18 سنة</td>
+                <td data-ar="الاثنين، الأربعاء" data-en="Mon, Wed">الاثنين، الأربعاء</td>
+                <td data-ar="6:00 م" data-en="6:00 PM">6:00 م</td>
+                <td data-ar="220 ريال" data-en="SAR 220">220 ريال</td>
+              </tr>
+              <tr data-type="solo">
+                <td data-ar="السباحة" data-en="Swimming">السباحة</td>
+                <td data-ar="6 – 40 سنة" data-en="6 – 40 years">6 – 40 سنة</td>
+                <td data-ar="السبت، الاثنين، الأربعاء" data-en="Sat, Mon, Wed">السبت، الاثنين، الأربعاء</td>
+                <td data-ar="4:00 م" data-en="4:00 PM">4:00 م</td>
+                <td data-ar="300 ريال" data-en="SAR 300">300 ريال</td>
+              </tr>
+              <tr data-type="solo">
+                <td data-ar="ألعاب القوى" data-en="Athletics">ألعاب القوى</td>
+                <td data-ar="12 سنة فأكثر" data-en="12+ years">12 سنة فأكثر</td>
+                <td data-ar="الأحد، الأربعاء" data-en="Sun, Wed">الأحد، الأربعاء</td>
+                <td data-ar="6:30 م" data-en="6:30 PM">6:30 م</td>
+                <td data-ar="180 ريال" data-en="SAR 180">180 ريال</td>
+              </tr>
+              <tr data-type="solo">
+                <td data-ar="التنس" data-en="Tennis">التنس</td>
+                <td data-ar="8 – 25 سنة" data-en="8 – 25 years">8 – 25 سنة</td>
+                <td data-ar="الثلاثاء، الخميس" data-en="Tue, Thu">الثلاثاء، الخميس</td>
+                <td data-ar="5:30 م" data-en="5:30 PM">5:30 م</td>
+                <td data-ar="350 ريال" data-en="SAR 350">350 ريال</td>
+              </tr>
+              <tr data-type="solo">
+                <td data-ar="اللياقة البدنية" data-en="Fitness">اللياقة البدنية</td>
+                <td data-ar="16 سنة فأكثر" data-en="16+ years">16 سنة فأكثر</td>
+                <td data-ar="يوميًا" data-en="Daily">يوميًا</td>
+                <td data-ar="7:00 ص / 8:00 م" data-en="7:00 AM / 8:00 PM">7:00 ص / 8:00 م</td>
+                <td data-ar="200 ريال" data-en="SAR 200">200 ريال</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="5" data-ar="الأسعار والمواعيد أمثلة توضيحية لأغراض المشروع فقط."
+                    data-en="Prices and times are sample values for the project only.">الأسعار والمواعيد أمثلة توضيحية لأغراض المشروع فقط.</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container grid-2">
+        <div>
+          <h2 class="section-title" data-ar="ماذا يشمل الاشتراك؟" data-en="What does the membership include?">ماذا يشمل الاشتراك؟</h2>
+          <ul class="check-list">
+            <li data-ar="مدربون معتمدون" data-en="Certified coaches">مدربون معتمدون</li>
+            <li data-ar="مرافق نظيفة وآمنة" data-en="Clean and safe facilities">مرافق نظيفة وآمنة</li>
+            <li data-ar="تقارير تقدم شهرية" data-en="Monthly progress reports">تقارير تقدم شهرية</li>
+            <li data-ar="حصة تجريبية مجانية" data-en="A free trial session">حصة تجريبية مجانية</li>
+            <li><span data-ar="خصم للأشقاء" data-en="Sibling discount">خصم للأشقاء</span> <span class="badge" data-ar="جديد" data-en="New">جديد</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="section-title" data-ar="كيف تنضم؟" data-en="How to join?">كيف تنضم؟</h2>
+          <ol class="num-list">
+            <li data-ar="املأ نموذج التواصل" data-en="Fill in the contact form">املأ نموذج التواصل</li>
+            <li data-ar="احجز حصة تجريبية" data-en="Book a trial session">احجز حصة تجريبية</li>
+            <li data-ar="قابل المدرب وحدد مستواك" data-en="Meet the coach and find your level">قابل المدرب وحدد مستواك</li>
+            <li data-ar="ابدأ التدريب" data-en="Start training">ابدأ التدريب</li>
+          </ol>
+          <a class="btn" href="contact.html" style="margin-top: 1rem;" data-ar="سجّل الآن" data-en="Register now">سجّل الآن</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-ar="أسئلة شائعة" data-en="Frequently asked questions">أسئلة شائعة</h2>
+        <details>
+          <summary data-ar="هل أحتاج إلى خبرة سابقة؟" data-en="Do I need previous experience?">هل أحتاج إلى خبرة سابقة؟</summary>
+          <p data-ar="لا، لدينا مجموعات للمبتدئين والمتوسطين والمتقدمين." data-en="No, we have groups for beginners, intermediate and advanced players.">لا، لدينا مجموعات للمبتدئين والمتوسطين والمتقدمين.</p>
+        </details>
+        <details>
+          <summary data-ar="هل توجد حصة تجريبية؟" data-en="Is there a trial session?">هل توجد حصة تجريبية؟</summary>
+          <p data-ar="نعم، الحصة الأولى مجانية لكل مشترك جديد." data-en="Yes, the first session is free for every new member.">نعم، الحصة الأولى مجانية لكل مشترك جديد.</p>
+        </details>
+        <details>
+          <summary data-ar="هل يمكنني الاشتراك في أكثر من رياضة؟" data-en="Can I join more than one sport?">هل يمكنني الاشتراك في أكثر من رياضة؟</summary>
+          <p data-ar="بالتأكيد، ويحصل المشترك في رياضتين أو أكثر على خصم خاص." data-en="Of course, and members who join two or more sports get a special discount.">بالتأكيد، ويحصل المشترك في رياضتين أو أكثر على خصم خاص.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 data-ar="نادي الأفق الرياضي" data-en="Horizon Sports Club">نادي الأفق الرياضي</h3>
+          <p data-ar="موقع تعليمي مصمم من الصفر كمشروع نهائي لمقرر تصميم المواقع. النادي افتراضي." data-en="An educational website built from scratch as the final project of the web design course. The club is fictional.">موقع تعليمي مصمم من الصفر كمشروع نهائي لمقرر تصميم المواقع. النادي افتراضي.</p>
+        </div>
+        <div>
+          <h3 data-ar="روابط سريعة" data-en="Quick links">روابط سريعة</h3>
+          <ul>
+            <li><a href="about.html" data-ar="من نحن" data-en="About">من نحن</a></li>
+            <li><a href="gallery.html" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+            <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy">© <span id="year">2026</span> <span data-ar="نادي الأفق الرياضي - جميع الحقوق محفوظة" data-en="Horizon Sports Club - All rights reserved">نادي الأفق الرياضي - جميع الحقوق محفوظة</span></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/programs.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Horizon Sports Club - نادي الأفق الرياضي">
+  <title data-ar="الرئيسية | نادي الأفق الرياضي" data-en="Home | Horizon Sports Club">الرئيسية | نادي الأفق الرياضي</title>
+
+  <!-- 1) EXTERNAL CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- 2) INTERNAL CSS (only for this page) -->
+  <style>
+    #hero .eyebrow {
+      background: rgba(198, 244, 50, 0.12);
+      padding: 0.2rem 1rem;
+      border-radius: 999px;
+    }
+    .why-box {
+      background: var(--navy);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 2rem;
+    }
+    .why-box h2 {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="site-header">
+    <nav id="navbar" class="container" aria-label="Main navigation">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span data-ar="نادي الأفق" data-en="Horizon Club">نادي الأفق</span>
+      </a>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html" class="active" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+        <li><a href="about.html" data-ar="من نحن" data-en="About">من نحن</a></li>
+        <li><a href="programs.html" data-ar="البرامج" data-en="Programs">البرامج</a></li>
+        <li><a href="gallery.html" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+        <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+        <li><a href="team.html" data-ar="فريق العمل" data-en="Team">فريق العمل</a></li>
+      </ul>
+      <button id="langBtn" class="btn btn-small" type="button">English</button>
+      <button id="menuBtn" class="icon-btn" type="button" aria-expanded="false"
+              aria-label="القائمة" data-ar-aria-label="القائمة" data-en-aria-label="Menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-ar="نادي الأفق الرياضي" data-en="Horizon Sports Club">نادي الأفق الرياضي</span>
+          <h1 data-ar="ابنِ جسمًا أقوى وعادةً تدوم" data-en="Build a stronger body and habits that last">ابنِ جسمًا أقوى وعادةً تدوم</h1>
+          <p class="lead" data-ar="تدريب احترافي في كرة القدم والسلة والسباحة وألعاب القوى والتنس واللياقة البدنية، لجميع الأعمار والمستويات."
+             data-en="Professional coaching in football, basketball, swimming, athletics, tennis and fitness for all ages and levels.">تدريب احترافي في كرة القدم والسلة والسباحة وألعاب القوى والتنس واللياقة البدنية، لجميع الأعمار والمستويات.</p>
+          <div class="btn-row">
+            <a class="btn" href="contact.html" data-ar="انضم الآن" data-en="Join now">انضم الآن</a>
+            <a class="btn btn-outline" href="programs.html" data-ar="استعرض البرامج" data-en="Explore programs">استعرض البرامج</a>
+          </div>
+        </div>
+        <img class="hero-img" src="images/hero.svg" width="800" height="500"
+             alt="مضمار رياضي عند الغروب" data-ar-alt="مضمار رياضي عند الغروب" data-en-alt="A sports track at sunset">
+      </div>
+    </section>
+
+    <div class="container">
+      <ul class="stats">
+        <li><strong class="count plus" data-target="1200">1200</strong><span data-ar="عضو نشط" data-en="Active members">عضو نشط</span></li>
+        <li><strong class="count plus" data-target="25">25</strong><span data-ar="مدرب معتمد" data-en="Certified coaches">مدرب معتمد</span></li>
+        <li><strong class="count" data-target="6">6</strong><span data-ar="رياضات متنوعة" data-en="Different sports">رياضات متنوعة</span></li>
+        <li><strong class="count plus" data-target="10">10</strong><span data-ar="سنوات خبرة" data-en="Years of experience">سنوات خبرة</span></li>
+      </ul>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-ar="رياضاتنا المميزة" data-en="Our featured sports">رياضاتنا المميزة</h2>
+        <p class="section-sub" data-ar="اختر الرياضة التي تناسبك وابدأ رحلتك مع مدربين متخصصين."
+           data-en="Pick the sport that suits you and start your journey with specialised coaches.">اختر الرياضة التي تناسبك وابدأ رحلتك مع مدربين متخصصين.</p>
+
+        <div class="cards">
+          <article class="card">
+            <img src="images/football.svg" width="800" height="500" alt="كرة قدم على أرض الملعب"
+                 data-ar-alt="كرة قدم على أرض الملعب" data-en-alt="A football on the pitch">
+            <div class="card-body">
+              <h3 data-ar="كرة القدم" data-en="Football">كرة القدم</h3>
+              <p data-ar="تدريب مهاري وتكتيكي لجميع المراكز مع مباريات ودية أسبوعية." data-en="Skills and tactics training for all positions with weekly friendly matches.">تدريب مهاري وتكتيكي لجميع المراكز مع مباريات ودية أسبوعية.</p>
+              <a class="link" href="programs.html" data-ar="اعرف المزيد" data-en="Learn more">اعرف المزيد</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/basketball.svg" width="800" height="500" alt="كرة سلة على الملعب"
+                 data-ar-alt="كرة سلة على الملعب" data-en-alt="A basketball on the court">
+            <div class="card-body">
+              <h3 data-ar="كرة السلة" data-en="Basketball">كرة السلة</h3>
+              <p data-ar="تطوير التسديد والتمرير والعمل الجماعي في صالات مجهزة." data-en="Improve shooting, passing and teamwork in fully equipped halls.">تطوير التسديد والتمرير والعمل الجماعي في صالات مجهزة.</p>
+              <a class="link" href="programs.html" data-ar="اعرف المزيد" data-en="Learn more">اعرف المزيد</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/swimming.svg" width="800" height="500" alt="مسابقات مسبح بحارات ملونة"
+                 data-ar-alt="مسابقات مسبح بحارات ملونة" data-en-alt="A swimming pool with colourful lanes">
+            <div class="card-body">
+              <h3 data-ar="السباحة" data-en="Swimming">السباحة</h3>
+              <p data-ar="من تعلّم الأساسيات حتى الاحتراف في مسبح نظيف وآمن." data-en="From learning the basics to competitive level in a clean and safe pool.">من تعلّم الأساسيات حتى الاحتراف في مسبح نظيف وآمن.</p>
+              <a class="link" href="programs.html" data-ar="اعرف المزيد" data-en="Learn more">اعرف المزيد</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container grid-2">
+        <div class="why-box">
+          <h2 data-ar="لماذا نادي الأفق؟" data-en="Why Horizon Club?">لماذا نادي الأفق؟</h2>
+          <ul class="check-list" style="margin-top: 1rem;">
+            <li data-ar="مدربون معتمدون وذوو خبرة" data-en="Certified and experienced coaches">مدربون معتمدون وذوو خبرة</li>
+            <li data-ar="مرافق حديثة ونظيفة وآمنة" data-en="Modern, clean and safe facilities">مرافق حديثة ونظيفة وآمنة</li>
+            <li data-ar="خطط تدريب مناسبة لكل مستوى" data-en="Training plans for every level">خطط تدريب مناسبة لكل مستوى</li>
+            <li data-ar="تقارير تقدم شهرية للأعضاء" data-en="Monthly progress reports">تقارير تقدم شهرية للأعضاء</li>
+            <li data-ar="حصة تجريبية مجانية للمشتركين الجدد" data-en="A free trial session for new members">حصة تجريبية مجانية للمشتركين الجدد</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="section-title" data-ar="ابدأ اليوم" data-en="Start today">ابدأ اليوم</h2>
+          <p data-ar="لا تحتاج إلى خبرة سابقة. فريقنا يساعدك على اختيار البرنامج المناسب ويتابع تقدمك خطوة بخطوة حتى تصل إلى هدفك."
+             data-en="No previous experience needed. Our team helps you choose the right program and follows your progress step by step until you reach your goal.">لا تحتاج إلى خبرة سابقة. فريقنا يساعدك على اختيار البرنامج المناسب ويتابع تقدمك خطوة بخطوة حتى تصل إلى هدفك.</p>
+          <div class="btn-row">
+            <a class="btn btn-dark" href="programs.html" data-ar="جدول البرامج" data-en="Programs table">جدول البرامج</a>
+            <a class="btn" href="gallery.html" data-ar="شاهد المعرض" data-en="See the gallery">شاهد المعرض</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <h2 data-ar="جرّب حصتك الأولى مجانًا" data-en="Try your first session for free">جرّب حصتك الأولى مجانًا</h2>
+        <p data-ar="سجّل بياناتك وسنتواصل معك خلال 24 ساعة." data-en="Send us your details and we will contact you within 24 hours.">سجّل بياناتك وسنتواصل معك خلال 24 ساعة.</p>
+        <a class="btn" href="contact.html" data-ar="سجّل الآن" data-en="Register now">سجّل الآن</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 data-ar="نادي الأفق الرياضي" data-en="Horizon Sports Club">نادي الأفق الرياضي</h3>
+          <p data-ar="موقع تعليمي مصمم من الصفر كمشروع نهائي لمقرر تصميم المواقع. النادي افتراضي." data-en="An educational website built from scratch as the final project of the web design course. The club is fictional.">موقع تعليمي مصمم من الصفر كمشروع نهائي لمقرر تصميم المواقع. النادي افتراضي.</p>
+        </div>
+        <div>
+          <h3 data-ar="روابط سريعة" data-en="Quick links">روابط سريعة</h3>
+          <ul>
+            <li><a href="about.html" data-ar="من نحن" data-en="About">من نحن</a></li>
+            <li><a href="programs.html" data-ar="البرامج" data-en="Programs">البرامج</a></li>
+            <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy">© <span id="year">2026</span> <span data-ar="نادي الأفق الرياضي - جميع الحقوق محفوظة" data-en="Horizon Sports Club - All rights reserved">نادي الأفق الرياضي - جميع الحقوق محفوظة</span></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

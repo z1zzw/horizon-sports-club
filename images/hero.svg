@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1d3a"/>
+      <stop offset="0.6" stop-color="#2a3f7a"/>
+      <stop offset="1" stop-color="#ff8a4c"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c6f432"/>
+      <stop offset="1" stop-color="#ff6b2c"/>
+    </linearGradient>
+    <clipPath id="above"><rect x="0" y="0" width="800" height="300"/></clipPath>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="400" cy="300" r="150" fill="url(#sun)" clip-path="url(#above)"/>
+  <rect x="0" y="300" width="800" height="200" fill="#0f2a55"/>
+  <g stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.9">
+    <line x1="400" y1="300" x2="-120" y2="500"/>
+    <line x1="400" y1="300" x2="60" y2="500"/>
+    <line x1="400" y1="300" x2="230" y2="500"/>
+    <line x1="400" y1="300" x2="400" y2="500"/>
+    <line x1="400" y1="300" x2="570" y2="500"/>
+    <line x1="400" y1="300" x2="740" y2="500"/>
+    <line x1="400" y1="300" x2="920" y2="500"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="3" opacity="0.5">
+    <line x1="0" y1="340" x2="800" y2="340"/>
+    <line x1="0" y1="395" x2="800" y2="395"/>
+    <line x1="0" y1="460" x2="800" y2="460"/>
+  </g>
+  <rect x="0" y="296" width="800" height="6" fill="#c6f432"/>
+</svg>

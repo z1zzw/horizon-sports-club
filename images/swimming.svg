@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <g stroke-linecap="round" stroke-width="8">
+    <line x1="0" y1="110" x2="800" y2="110" stroke="#ffffff" stroke-dasharray="2 22"/>
+    <line x1="0" y1="215" x2="800" y2="215" stroke="#ff6b2c" stroke-dasharray="2 22"/>
+    <line x1="0" y1="320" x2="800" y2="320" stroke="#ffffff" stroke-dasharray="2 22"/>
+    <line x1="0" y1="425" x2="800" y2="425" stroke="#ff6b2c" stroke-dasharray="2 22"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.55">
+    <path d="M0 160 Q50 135 100 160 T200 160 T300 160 T400 160 T500 160 T600 160 T700 160 T800 160"/>
+    <path d="M0 265 Q50 240 100 265 T200 265 T300 265 T400 265 T500 265 T600 265 T700 265 T800 265"/>
+    <path d="M0 370 Q50 345 100 370 T200 370 T300 370 T400 370 T500 370 T600 370 T700 370 T800 370"/>
+  </g>
+  <rect x="0" y="0" width="800" height="26" fill="#ffffff" opacity="0.35"/>
+  <rect x="0" y="474" width="800" height="26" fill="#ffffff" opacity="0.2"/>
+</svg>

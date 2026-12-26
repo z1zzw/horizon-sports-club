@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Group members - فريق العمل">
+  <title data-ar="فريق العمل | نادي الأفق الرياضي" data-en="Team | Horizon Sports Club">فريق العمل | نادي الأفق الرياضي</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    .project-box {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.8rem;
+    }
+    .project-box li {
+      margin-bottom: 0.4rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="site-header">
+    <nav id="navbar" class="container" aria-label="Main navigation">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span data-ar="نادي الأفق" data-en="Horizon Club">نادي الأفق</span>
+      </a>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+        <li><a href="about.html" data-ar="من نحن" data-en="About">من نحن</a></li>
+        <li><a href="programs.html" data-ar="البرامج" data-en="Programs">البرامج</a></li>
+        <li><a href="gallery.html" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+        <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+        <li><a href="team.html" class="active" data-ar="فريق العمل" data-en="Team">فريق العمل</a></li>
+      </ul>
+      <button id="langBtn" class="btn btn-small" type="button">English</button>
+      <button id="menuBtn" class="icon-btn" type="button" aria-expanded="false"
+              aria-label="القائمة" data-ar-aria-label="القائمة" data-en-aria-label="Menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-ar="فريق العمل" data-en="Group members">فريق العمل</h1>
+        <p data-ar="أسماء أعضاء المجموعة تظهر بترتيب عشوائي مع كل تحديث للصفحة."
+           data-en="The group members' names appear in a random order each time the page is refreshed.">أسماء أعضاء المجموعة تظهر بترتيب عشوائي مع كل تحديث للصفحة.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-ar="أعضاء المجموعة" data-en="Group members">أعضاء المجموعة</h2>
+
+        <!-- The list items are generated (in random order) by js/team.js -->
+        <ul id="members">
+          <li class="member">
+            <div class="avatar">أ</div>
+            <h3>أحمد عمر العطوي</h3>
+            <p>مصمم ومطوّر الموقع</p>
+            <span class="tag">451007570</span>
+          </li>
+        </ul>
+
+        <button id="shuffleBtn" class="btn btn-dark" type="button" data-ar="إعادة الترتيب العشوائي" data-en="Shuffle again">إعادة الترتيب العشوائي</button>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="project-box">
+          <h2 class="section-title" data-ar="عن المشروع" data-en="About the project">عن المشروع</h2>
+          <p data-ar="هذا الموقع هو المشروع النهائي لمقرر تصميم المواقع، وقد تم بناؤه من الصفر بدون أي قوالب جاهزة باستخدام:"
+             data-en="This website is the final project of the web design course. It was built from scratch with no predesigned templates, using:">هذا الموقع هو المشروع النهائي لمقرر تصميم المواقع، وقد تم بناؤه من الصفر بدون أي قوالب جاهزة باستخدام:</p>
+          <ul style="margin-top: 0.8rem;">
+            <li>HTML5</li>
+            <li data-ar="CSS3 (خارجي + داخلي + مضمّن)" data-en="CSS3 (external + internal + inline)">CSS3 (خارجي + داخلي + مضمّن)</li>
+            <li data-ar="JavaScript (التحقق من النموذج، الترتيب العشوائي، تبديل اللغة)" data-en="JavaScript (form validation, random order, language switch)">JavaScript (التحقق من النموذج، الترتيب العشوائي، تبديل اللغة)</li>
+            <li data-ar="تصميم متجاوب يعمل على الجوال والتابلت والحاسب" data-en="Responsive design for phones, tablets and computers">تصميم متجاوب يعمل على الجوال والتابلت والحاسب</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 data-ar="نادي الأفق الرياضي" data-en="Horizon Sports Club">نادي الأفق الرياضي</h3>
+          <p data-ar="موقع تعليمي مصمم من الصفر كمشروع نهائي لمقرر تصميم المواقع. النادي افتراضي." data-en="An educational website built from scratch as the final project of the web design course. The club is fictional.">موقع تعليمي مصمم من الصفر كمشروع نهائي لمقرر تصميم المواقع. النادي افتراضي.</p>
+        </div>
+        <div>
+          <h3 data-ar="روابط سريعة" data-en="Quick links">روابط سريعة</h3>
+          <ul>
+            <li><a href="about.html" data-ar="من نحن" data-en="About">من نحن</a></li>
+            <li><a href="programs.html" data-ar="البرامج" data-en="Programs">البرامج</a></li>
+            <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy">© <span id="year">2026</span> <span data-ar="نادي الأفق الرياضي - جميع الحقوق محفوظة" data-en="Horizon Sports Club - All rights reserved">نادي الأفق الرياضي - جميع الحقوق محفوظة</span></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/team.js"></script>
+</body>
+</html>

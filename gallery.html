@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Photo and video gallery - معرض الصور والفيديو">
+  <title data-ar="المعرض | نادي الأفق الرياضي" data-en="Gallery | Horizon Sports Club">المعرض | نادي الأفق الرياضي</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    .gallery figcaption::before {
+      content: "● ";
+      color: var(--orange);
+    }
+    #videoSection .video-box {
+      max-width: 900px;
+      margin-inline: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="site-header">
+    <nav id="navbar" class="container" aria-label="Main navigation">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span data-ar="نادي الأفق" data-en="Horizon Club">نادي الأفق</span>
+      </a>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+        <li><a href="about.html" data-ar="من نحن" data-en="About">من نحن</a></li>
+        <li><a href="programs.html" data-ar="البرامج" data-en="Programs">البرامج</a></li>
+        <li><a href="gallery.html" class="active" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+        <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+        <li><a href="team.html" data-ar="فريق العمل" data-en="Team">فريق العمل</a></li>
+      </ul>
+      <button id="langBtn" class="btn btn-small" type="button">English</button>
+      <button id="menuBtn" class="icon-btn" type="button" aria-expanded="false"
+              aria-label="القائمة" data-ar-aria-label="القائمة" data-en-aria-label="Menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-ar="معرض الصور والفيديو" data-en="Photo and video gallery">معرض الصور والفيديو</h1>
+        <p data-ar="لمحات من رياضاتنا وأجواء التدريب. اضغط على أي صورة لتكبيرها."
+           data-en="Glimpses of our sports and training atmosphere. Click any image to enlarge it.">لمحات من رياضاتنا وأجواء التدريب. اضغط على أي صورة لتكبيرها.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gallery">
+          <figure>
+            <button class="thumb" type="button">
+              <img src="images/football.svg" width="800" height="500" alt="كرة القدم" data-ar-alt="كرة القدم" data-en-alt="Football">
+            </button>
+            <figcaption data-ar="كرة القدم" data-en="Football">كرة القدم</figcaption>
+          </figure>
+          <figure>
+            <button class="thumb" type="button">
+              <img src="images/basketball.svg" width="800" height="500" alt="كرة السلة" data-ar-alt="كرة السلة" data-en-alt="Basketball">
+            </button>
+            <figcaption data-ar="كرة السلة" data-en="Basketball">كرة السلة</figcaption>
+          </figure>
+          <figure>
+            <button class="thumb" type="button">
+              <img src="images/swimming.svg" width="800" height="500" alt="السباحة" data-ar-alt="السباحة" data-en-alt="Swimming">
+            </button>
+            <figcaption data-ar="السباحة" data-en="Swimming">السباحة</figcaption>
+          </figure>
+          <figure>
+            <button class="thumb" type="button">
+              <img src="images/athletics.svg" width="800" height="500" alt="ألعاب القوى" data-ar-alt="ألعاب القوى" data-en-alt="Athletics">
+            </button>
+            <figcaption data-ar="ألعاب القوى" data-en="Athletics">ألعاب القوى</figcaption>
+          </figure>
+          <figure>
+            <button class="thumb" type="button">
+              <img src="images/tennis.svg" width="800" height="500" alt="التنس" data-ar-alt="التنس" data-en-alt="Tennis">
+            </button>
+            <figcaption data-ar="التنس" data-en="Tennis">التنس</figcaption>
+          </figure>
+          <figure>
+            <button class="thumb" type="button">
+              <img src="images/fitness.svg" width="800" height="500" alt="اللياقة البدنية" data-ar-alt="اللياقة البدنية" data-en-alt="Fitness">
+            </button>
+            <figcaption data-ar="اللياقة البدنية" data-en="Fitness">اللياقة البدنية</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="videoSection" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-ar="فيديو تعريفي" data-en="Introduction video">فيديو تعريفي</h2>
+        <p class="section-sub" data-ar="شاهد فيديو قصيرًا عن أجواء النادي." data-en="Watch a short video about the club atmosphere.">شاهد فيديو قصيرًا عن أجواء النادي.</p>
+        <div class="video-box">
+          <video id="introVideo" controls preload="metadata" poster="images/video-poster.jpg" width="854" height="480">
+            <source src="video/intro.mp4" type="video/mp4">
+            Your browser does not support the video tag. / متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox (opened by gallery.js) -->
+  <div id="lightbox" role="dialog" aria-modal="true">
+    <button id="lightboxClose" class="btn" type="button" data-ar="إغلاق ✕" data-en="Close ✕">إغلاق ✕</button>
+    <img id="lightboxImg" src="images/football.svg" alt="">
+  </div>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 data-ar="نادي الأفق الرياضي" data-en="Horizon Sports Club">نادي الأفق الرياضي</h3>
+          <p data-ar="موقع تعليمي مصمم من الصفر كمشروع نهائي لمقرر تصميم المواقع. النادي افتراضي." data-en="An educational website built from scratch as the final project of the web design course. The club is fictional.">موقع تعليمي مصمم من الصفر كمشروع نهائي لمقرر تصميم المواقع. النادي افتراضي.</p>
+        </div>
+        <div>
+          <h3 data-ar="روابط سريعة" data-en="Quick links">روابط سريعة</h3>
+          <ul>
+            <li><a href="about.html" data-ar="من نحن" data-en="About">من نحن</a></li>
+            <li><a href="programs.html" data-ar="البرامج" data-en="Programs">البرامج</a></li>
+            <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy">© <span id="year">2026</span> <span data-ar="نادي الأفق الرياضي - جميع الحقوق محفوظة" data-en="Horizon Sports Club - All rights reserved">نادي الأفق الرياضي - جميع الحقوق محفوظة</span></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
